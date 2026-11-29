@@ -2,10 +2,9 @@
 """
 Simulador de sistemas LTI continuos y discretos
 Universidad del Cauca - FIET
+Autor(es): Victor H. Samboni
 
-Restricción: NO se usan scipy.signal, control, numpy.convolve ni numpy.fft.
-Solo numpy básico (arange, zeros, exp, sin, cos, abs, angle) y matplotlib.
-Ejecutar:  python simulador_lti.py
+
 """
 import tkinter as tk
 from tkinter import ttk, messagebox
